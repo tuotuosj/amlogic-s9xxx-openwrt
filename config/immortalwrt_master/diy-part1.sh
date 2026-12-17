@@ -2,13 +2,11 @@
 #========================================================================================================================
 # https://github.com/ophub/amlogic-s9xxx-openwrt
 # Description: Automatically Build OpenWrt
-# Function: DIY script (Before updating feeds — modify the default IP, hostname, theme, add/remove packages, etc.)
-# Source code repository: https://github.com/immortalwrt/immortalwrt / Branch: master
+# Function: DIY script (Before updating feeds)
+# N1 精简版定制：中文 + AdGuard Home + SmartDNS + PassWall
 #========================================================================================================================
 
-# Add a custom feed source
-# sed -i '$a src-git lienol https://github.com/Lienol/openwrt-package' feeds.conf.default
-
-# Remove unnecessary packages
-# rm -rf package/emortal/{autosamba,ipv6-helper}
-
+# 本方案全部使用 ImmortalWrt 官方源自带的包，无需添加第三方 feed。
+# （luci-app-passwall / luci-app-smartdns / luci-app-adguardhome 官方源均已包含）
+# 如需扩展可在此添加，例如：
+# sed -i '$a src-git passwall https://github.com/Openwrt-Passwall/openwrt-passwall.git;main' feeds.conf.default
